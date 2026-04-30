@@ -1,0 +1,7 @@
+{
+  "pipeline": "image-caption-rewrite",
+  "input": {
+    "imageUrl": "https://example.com/image.png",
+    "style": "museum label"
+  }
+}

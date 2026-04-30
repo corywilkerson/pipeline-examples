@@ -1,0 +1,6 @@
+{
+  "pipeline": "text-structured-summary",
+  "input": {
+    "text": "Ada shipped a tiny observability tool for image pipelines. It records stage timing, failed provider calls, and artifact sizes, then summarizes reliability trends every morning."
+  }
+}

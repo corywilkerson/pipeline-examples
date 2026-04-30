@@ -1,0 +1,7 @@
+{
+  "pipeline": "prompt-image-variation",
+  "input": {
+    "prompt": "a cabin on a foggy hill at sunrise",
+    "variation": "make it look like a 1960s paperback cover"
+  }
+}

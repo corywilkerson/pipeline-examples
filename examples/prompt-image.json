@@ -1,0 +1,7 @@
+{
+  "pipeline": "prompt-image",
+  "input": {
+    "prompt": "a tiny robot watering a houseplant",
+    "style": "ink drawing"
+  }
+}

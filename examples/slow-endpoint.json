@@ -1,0 +1,6 @@
+{
+  "pipeline": "slow-endpoint",
+  "input": {
+    "message": "process this with a pretend long-running API"
+  }
+}
